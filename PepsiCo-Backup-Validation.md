@@ -34,8 +34,7 @@ To validate the **Cognos DB2 Backup** (which includes both the DB2 online backup
     - Path: `/data/iacsadm11-azdevops-agent/1/s/pepco-backup`
 
 
-
-    <img width="1296" alt="working directory" src="https://github.com/user-attachments/assets/2706a79b-5664-4494-b26f-cae78f192bad">
+<img width="1296" alt="working directory" src="https://github.com/user-attachments/assets/2706a79b-5664-4494-b26f-cae78f192bad">
 
 4. **Open the host file** for the relevant environment (dev, prod, or preprod) to get the details of the Cognos server.
 5. **Login to the Cognos server** using the SSH command:
