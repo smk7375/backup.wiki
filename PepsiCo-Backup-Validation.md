@@ -45,10 +45,13 @@ To validate the **Cognos DB2 Backup** (which includes both the DB2 online backup
     - Path: `/data/DB2/online-backup-db2`
 
 
+
 <img width="1059" alt="online_baackup_db2" src="https://github.com/user-attachments/assets/0439e61a-c551-485c-ba52-bb43bb24609d">
 
 7. Navigate to the backup location for the **DB2 Config Backup**:
     - Path: `/data/DB2/backup-conf`
+
+---
 
 <img width="936" alt="config backup_db2" src="https://github.com/user-attachments/assets/b963029d-daf0-4c0b-8192-2eab9054e11d">
 
